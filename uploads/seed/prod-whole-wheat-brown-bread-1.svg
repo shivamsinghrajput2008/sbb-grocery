@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="480" rx="36" fill="url(#g)"/>
+  <circle cx="240" cy="200" r="118" fill="rgba(255,255,255,0.65)"/>
+  <text x="240" y="232" font-size="112" text-anchor="middle" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">🍞</text>
+  <rect x="44" y="356" width="392" height="72" rx="18" fill="rgba(255,255,255,0.88)"/>
+  <text x="240" y="400" font-size="22" font-weight="700" fill="#0F172A" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif">Whole Wheat Brown Bread</text>
+</svg>
